@@ -64,21 +64,25 @@ My interests include **Data Analytics, Data Science, Machine Learning, Artificia
 
 ## 🚀 Featured Projects
 
-### 1. Sonor Music Recommender System
-A music recommendation project focused on exploring recommendation techniques and providing personalised music suggestions.
+### 1. Business Intelligence Analyst Dashboard
+A sales analytics dashboard built using Java Spring Boot, PostgreSQL, and Chart.js. It provides interactive insights into sales performance, products, customers, and regional revenue.
 
-### 2. LLM Municipality Chatbot (THEO)
-An AI-powered chatbot exploring the use of Large Language Models to provide municipality-related information through conversational interactions.
+🔗 [View Project on GitHub](https://github.com/cate0123/Business-Intelligence-Analyst)
 
-### 3. RestaurantApp
-A restaurant application built with Flutter and Firebase, featuring restaurant browsing, cart functionality, ordering, and order management.
+### 2. Sonor Music Recommender System
+A music recommendation system exploring recommendation techniques and personalised music suggestions.
 
-### 4. Business Intelligence Analyst Dashboard
-A sales analytics dashboard built with Java Spring Boot, PostgreSQL, and Chart.js. It provides interactive insights into sales performance, products, customers, and regional revenue.
+🔗 [View Project on GitHub](https://github.com/cate0123/Sonor-music-recommender-system)
 
-[View Business Intelligence Dashboard](https://github.com/cate0123/Business-Intelligence-Analyst)
+### 3. LLM Municipality Chatbot (THEO)
+An AI-powered chatbot using Large Language Models to provide municipality-related information through conversational interactions.
 
----
+🔗 [View Project on GitHub](https://github.com/cate0123/LLM_municipality_chatbot)
+
+### 4. RestaurantApp
+A restaurant application developed using Flutter and Firebase, featuring restaurant browsing, cart functionality, ordering, and order management.
+
+🔗 [View Project on GitHub](https://github.com/cate0123/restaurantapp)
 
 ## 🎯 Career Interests
 
